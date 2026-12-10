@@ -62,3 +62,9 @@ ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets)
 
 alias reload-shell="source ~/.config/zsh/.zshrc"
 alias modify-shell="nvim ~/.config/zsh/.zshrc"
+
+# The next line updates PATH for the Google Cloud SDK.
+if [ -f '/home/tadgh/google-cloud-sdk/path.zsh.inc' ]; then . '/home/tadgh/google-cloud-sdk/path.zsh.inc'; fi
+
+# The next line enables shell command completion for gcloud.
+if [ -f '/home/tadgh/google-cloud-sdk/completion.zsh.inc' ]; then . '/home/tadgh/google-cloud-sdk/completion.zsh.inc'; fi
