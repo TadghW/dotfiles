@@ -7,7 +7,7 @@
 # Verified against rioterm 0.5.28.
 
 # Look for themes/<name>.toml next to this file.
-theme = "catppuccin-mocha"
+theme = "zenwritten-light"
 
 # Re-read this file on save, no restart needed.
 live-config-reload = true
