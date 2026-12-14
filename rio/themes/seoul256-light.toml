@@ -1,0 +1,42 @@
+# Seoul256 Light
+# Source: junegunn/seoul256.vim: colors/seoul256.vim (light, bg 253) and iterm2/seoul256-light.itermcolors.
+
+[colors]
+
+foreground       = '#616161'
+background       = '#e1e1e1'
+cursor           = '#4e4e4e'
+selection-foreground = '#4e4e4e'
+selection-background = '#bcdede'
+
+# Normal
+black            = '#4e4e4e'
+red              = '#af5f5f'
+green            = '#5f885f'
+yellow           = '#af8760'
+blue             = '#5f87ae'
+magenta          = '#875f87'
+cyan             = '#5f8787'
+white            = '#e4e4e4'
+
+# Dim (same as normal)
+dim-foreground   = '#616161'
+dim-black        = '#4e4e4e'
+dim-red          = '#af5f5f'
+dim-green        = '#5f885f'
+dim-yellow       = '#af8760'
+dim-blue         = '#5f87ae'
+dim-magenta      = '#875f87'
+dim-cyan         = '#5f8787'
+dim-white        = '#e4e4e4'
+
+# Light
+light-foreground = '#616161'
+light-black      = '#3a3a3a'
+light-red        = '#870100'
+light-green      = '#005f00'
+light-yellow     = '#d8865f'
+light-blue       = '#0087af'
+light-magenta    = '#87025f'
+light-cyan       = '#008787'
+light-white      = '#eeeeee'

@@ -1,6 +1,6 @@
 return {
   "nvim-lualine/lualine.nvim",
-  dependencies = { "nvim-tree/nvim-web-devicons", "catppuccin" },
+  dependencies = { "nvim-tree/nvim-web-devicons", "seoul256.vim" },
   config = function()
     local function commandline_component()
       if vim.api.nvim_get_mode().mode ~= "c" then
@@ -18,7 +18,9 @@ return {
 
     require("lualine").setup({
       options = {
-        theme = "catppuccin-mocha",
+        -- lualine's bundled `seoul256` theme is the dark variant; `auto` builds one
+        -- from the active highlight groups instead.
+        theme = "auto",
         globalstatus = true,
       },
       sections = {
