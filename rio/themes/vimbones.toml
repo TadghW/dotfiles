@@ -1,0 +1,42 @@
+# Zenbones Vimbones
+# Source: zenbones-theme/zenbones.nvim: vimbones (rendered highlights + extras/ghostty/vimbones).
+
+[colors]
+
+foreground       = '#353535'
+background       = '#f0f0ca'
+cursor           = '#353535'
+selection-foreground = '#353535'
+selection-background = '#d7d7d7'
+
+# Normal
+black            = '#f0f0ca'
+red              = '#a8334c'
+green            = '#4f6c31'
+yellow           = '#944927'
+blue             = '#286486'
+magenta          = '#88507d'
+cyan             = '#3b8992'
+white            = '#353535'
+
+# Dim (same as normal)
+dim-foreground   = '#353535'
+dim-black        = '#f0f0ca'
+dim-red          = '#a8334c'
+dim-green        = '#4f6c31'
+dim-yellow       = '#944927'
+dim-blue         = '#286486'
+dim-magenta      = '#88507d'
+dim-cyan         = '#3b8992'
+dim-white        = '#353535'
+
+# Light
+light-foreground = '#353535'
+light-black      = '#c6c6a3'
+light-red        = '#94253e'
+light-green      = '#3f5a22'
+light-yellow     = '#803d1c'
+light-blue       = '#1d5573'
+light-magenta    = '#7b3b70'
+light-cyan       = '#2b747c'
+light-white      = '#5c5c5c'
