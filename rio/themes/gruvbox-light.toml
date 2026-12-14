@@ -1,0 +1,42 @@
+# Gruvbox Light
+# Source: ellisonleao/gruvbox.nvim: lua/gruvbox.lua palette, background=light, contrast=medium (default).
+
+[colors]
+
+foreground       = '#3c3836'
+background       = '#fbf1c7'
+cursor           = '#3c3836'
+selection-foreground = '#3c3836'
+selection-background = '#bdae93'
+
+# Normal
+black            = '#fbf1c7'
+red              = '#cc241d'
+green            = '#98971a'
+yellow           = '#d79921'
+blue             = '#458588'
+magenta          = '#b16286'
+cyan             = '#689d6a'
+white            = '#7c6f64'
+
+# Dim (same as normal)
+dim-foreground   = '#3c3836'
+dim-black        = '#fbf1c7'
+dim-red          = '#cc241d'
+dim-green        = '#98971a'
+dim-yellow       = '#d79921'
+dim-blue         = '#458588'
+dim-magenta      = '#b16286'
+dim-cyan         = '#689d6a'
+dim-white        = '#7c6f64'
+
+# Light
+light-foreground = '#3c3836'
+light-black      = '#928374'
+light-red        = '#9d0006'
+light-green      = '#79740e'
+light-yellow     = '#b57614'
+light-blue       = '#076678'
+light-magenta    = '#8f3f71'
+light-cyan       = '#427b58'
+light-white      = '#3c3836'
