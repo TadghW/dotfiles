@@ -1,0 +1,42 @@
+# Zenbones Tokyobones (light)
+# Source: zenbones-theme/zenbones.nvim: tokyobones, background=light (rendered highlights + extras/ghostty/tokyobones_light).
+
+[colors]
+
+foreground       = '#333a57'
+background       = '#d6d7dc'
+cursor           = '#333a57'
+selection-foreground = '#333a57'
+selection-background = '#bbc0d8'
+
+# Normal
+black            = '#d6d7dc'
+red              = '#8b4351'
+green            = '#34645d'
+yellow           = '#8f5e14'
+blue             = '#34548c'
+magenta          = '#5a4a79'
+cyan             = '#176775'
+white            = '#333a57'
+
+# Dim (same as normal)
+dim-foreground   = '#333a57'
+dim-black        = '#d6d7dc'
+dim-red          = '#8b4351'
+dim-green        = '#34645d'
+dim-yellow       = '#8f5e14'
+dim-blue         = '#34548c'
+dim-magenta      = '#5a4a79'
+dim-cyan         = '#176775'
+dim-white        = '#333a57'
+
+# Light
+light-foreground = '#333a57'
+light-black      = '#adb0bd'
+light-red        = '#7e3242'
+light-green      = '#26554f'
+light-yellow     = '#794e0d'
+light-blue       = '#26467a'
+light-magenta    = '#503875'
+light-cyan       = '#34645d'
+light-white      = '#56618d'
