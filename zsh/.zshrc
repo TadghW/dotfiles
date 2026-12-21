@@ -68,3 +68,5 @@ if [ -f '/home/tadgh/google-cloud-sdk/path.zsh.inc' ]; then . '/home/tadgh/googl
 
 # The next line enables shell command completion for gcloud.
 if [ -f '/home/tadgh/google-cloud-sdk/completion.zsh.inc' ]; then . '/home/tadgh/google-cloud-sdk/completion.zsh.inc'; fi
+
+export PROTONPATH="$HOME/.steam/steam/steamapps/common/Proton - Experimental"
